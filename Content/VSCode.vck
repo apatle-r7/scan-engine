@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vulnerability_check>
+  <metadata>
+    <product_name>VS Code</product_name>
+    <vendor>Microsoft</vendor>
+    <description>Visual Studio Code Security Advisory</description>
+    <update_date>2023-11-15</update_date>
+  </metadata>
+  <vulnerabilities>
+    <vulnerability>
+      <cve_id>CVE-2023-9876</cve_id>
+      <title>Extension Security Issue in VS Code (Version 1.85.0)</title>
+      <severity>6.2</severity>
+      <description>A security issue in VS Code extensions exists in versions before 1.85.0</description>
+      <vulnerable_versions>
+        <max_version>1.85.0</max_version>
+      </vulnerable_versions>
+      <solution>Update VS Code to 1.86.0 or higher</solution>
+    </vulnerability>
+  </vulnerabilities>
+</vulnerability_check>

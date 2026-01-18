@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vulnerability_check>
+  <metadata>
+    <product_name>PyCharm</product_name>
+    <vendor>JetBrains</vendor>
+    <description>PyCharm Integrated Development Environment Security Advisory</description>
+    <update_date>2023-06-01</update_date>
+  </metadata>
+  <vulnerabilities>
+    <vulnerability>
+      <cve_id>CVE-2023-1234</cve_id>
+      <title>Remote Code Execution in PyCharm (Version 2023.2.0)</title>
+      <severity>9.8</severity>
+      <description>A remote code execution vulnerability exists in PyCharm versions before 2023.2.0</description>
+      <vulnerable_versions>
+        <max_version>2023.2.0</max_version>
+      </vulnerable_versions>
+      <solution>Update PyCharm to 2023.2.1 or higher</solution>
+    </vulnerability>
+    <vulnerability>
+      <cve_id>CVE-2023-5678</cve_id>
+      <title>Path Traversal in PyCharm (Version 2023.1.6)</title>
+      <severity>7.5</severity>
+      <description>A path traversal vulnerability exists in PyCharm versions before 2023.1.6</description>
+      <vulnerable_versions>
+        <max_version>2023.1.6</max_version>
+      </vulnerable_versions>
+      <solution>Update PyCharm to 2023.1.6 or higher</solution>
+    </vulnerability>
+  </vulnerabilities>
+</vulnerability_check>

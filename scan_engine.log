@@ -1,0 +1,246 @@
+[2026-01-18 15:13:12] INFO - Scan Started
+[2026-01-18 15:13:12] DEBUG - Loading Fingerprint from /Users/apatle/scan-engine/data/fingerprint.json
+[2026-01-18 15:13:12] INFO - Found 5 products to check.
+[2026-01-18 15:13:12] DEBUG - Scanning PyCharm version 2023.1.5
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/VSCode.vck: not well-formed (invalid token): line 12, column 50
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Docker.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Python.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/PyCharm.vck: not well-formed (invalid token): line 12, column 47
+[2026-01-18 15:13:12] DEBUG - No VCK content found for PyCharm. Marking as NOT_SCANNED.
+[2026-01-18 15:13:12] DEBUG - Scanning VS Code version 1.85.0
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/VSCode.vck: not well-formed (invalid token): line 12, column 50
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Docker.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Python.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/PyCharm.vck: not well-formed (invalid token): line 12, column 47
+[2026-01-18 15:13:12] DEBUG - No VCK content found for VS Code. Marking as NOT_SCANNED.
+[2026-01-18 15:13:12] DEBUG - Scanning Python version 3.9.2
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/VSCode.vck: not well-formed (invalid token): line 12, column 50
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Docker.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Python.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/PyCharm.vck: not well-formed (invalid token): line 12, column 47
+[2026-01-18 15:13:12] DEBUG - No VCK content found for Python. Marking as NOT_SCANNED.
+[2026-01-18 15:13:12] DEBUG - Scanning Node.js version 18.12.0
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/VSCode.vck: not well-formed (invalid token): line 12, column 50
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Docker.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Python.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/PyCharm.vck: not well-formed (invalid token): line 12, column 47
+[2026-01-18 15:13:12] DEBUG - No VCK content found for Node.js. Marking as NOT_SCANNED.
+[2026-01-18 15:13:12] DEBUG - Scanning Docker version 20.10.5
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/VSCode.vck: not well-formed (invalid token): line 12, column 50
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Docker.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/Python.vck: not well-formed (invalid token): line 12, column 45
+[2026-01-18 15:13:12] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 15:13:12] ERROR - Failed to parse VCK file /Users/apatle/scan-engine/Content/PyCharm.vck: not well-formed (invalid token): line 12, column 47
+[2026-01-18 15:13:12] DEBUG - No VCK content found for Docker. Marking as NOT_SCANNED.
+[2026-01-18 15:13:12] INFO - Scan Completed. Report saved to /Users/apatle/scan-engine/data/scan_results.json
+[2026-01-18 15:13:47] INFO - Scan Started
+[2026-01-18 15:13:47] DEBUG - Loading Fingerprint from /Users/apatle/scan-engine/data/fingerprint.json
+[2026-01-18 15:13:47] INFO - Found 5 products to check.
+[2026-01-18 15:13:47] DEBUG - Scanning PyCharm version 2023.1.5
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 15:13:47] DEBUG - Found matching VCK content for PyCharm
+[2026-01-18 15:13:47] WARNING - MATCH: PyCharm 2023.1.5 < 2023.2.0. Status: VULNERABLE. CVE: CVE-2023-1234
+[2026-01-18 15:13:47] DEBUG - Scanning VS Code version 1.85.0
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:47] DEBUG - Found matching VCK content for VS Code
+[2026-01-18 15:13:47] INFO - NO MATCH: VS Code 1.85.0 is not vulnerable to checked CVEs.
+[2026-01-18 15:13:47] DEBUG - Scanning Python version 3.9.2
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:47] DEBUG - Found matching VCK content for Python
+[2026-01-18 15:13:47] WARNING - MATCH: Python 3.9.2 < 3.11.0. Status: VULNERABLE. CVE: CVE-2023-2345
+[2026-01-18 15:13:47] DEBUG - Scanning Node.js version 18.12.0
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 15:13:47] DEBUG - No VCK content found for Node.js. Marking as NOT_SCANNED.
+[2026-01-18 15:13:47] DEBUG - Scanning Docker version 20.10.5
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 15:13:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 15:13:47] DEBUG - Found matching VCK content for Docker
+[2026-01-18 15:13:47] WARNING - MATCH: Docker 20.10.5 < 24.0.0. Status: VULNERABLE. CVE: CVE-2023-4567
+[2026-01-18 15:13:47] INFO - Scan Completed. Report saved to /Users/apatle/scan-engine/data/scan_results.json
+[2026-01-18 19:18:46] INFO - Scan Started
+[2026-01-18 19:18:46] DEBUG - Loading Fingerprint from /Users/apatle/scan-engine/data/fingerprint.json
+[2026-01-18 19:18:46] INFO - Found 5 products to check.
+[2026-01-18 19:18:46] DEBUG - Scanning PyCharm version 2023.1.5
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:46] DEBUG - Found matching VCK content for PyCharm
+[2026-01-18 19:18:46] WARNING - MATCH: PyCharm 2023.1.5 < 2023.2.0. Status: VULNERABLE. CVE: CVE-2023-1234
+[2026-01-18 19:18:46] DEBUG - Scanning VS Code version 1.85.0
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:46] DEBUG - Found matching VCK content for VS Code
+[2026-01-18 19:18:46] INFO - NO MATCH: VS Code 1.85.0 is not vulnerable to checked CVEs.
+[2026-01-18 19:18:46] DEBUG - Scanning Python version 3.9.2
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:46] DEBUG - Found matching VCK content for Python
+[2026-01-18 19:18:46] WARNING - MATCH: Python 3.9.2 < 3.11.0. Status: VULNERABLE. CVE: CVE-2023-2345
+[2026-01-18 19:18:46] DEBUG - Scanning Node.js version 18.12.0
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:46] DEBUG - No VCK content found for Node.js. Marking as NOT_SCANNED.
+[2026-01-18 19:18:46] DEBUG - Scanning Docker version 20.10.5
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:46] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:46] DEBUG - Found matching VCK content for Docker
+[2026-01-18 19:18:46] WARNING - MATCH: Docker 20.10.5 < 24.0.0. Status: VULNERABLE. CVE: CVE-2023-4567
+[2026-01-18 19:18:46] INFO - Scan Completed. Report saved to /Users/apatle/scan-engine/data/scan_results.json
+[2026-01-18 19:18:47] INFO - Scan Started
+[2026-01-18 19:18:47] DEBUG - Loading Fingerprint from /Users/apatle/scan-engine/data/fingerprint.json
+[2026-01-18 19:18:47] INFO - Found 5 products to check.
+[2026-01-18 19:18:47] DEBUG - Scanning PyCharm version 2023.1.5
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for PyCharm
+[2026-01-18 19:18:47] WARNING - MATCH: PyCharm 2023.1.5 < 2023.2.0. Status: VULNERABLE. CVE: CVE-2023-1234
+[2026-01-18 19:18:47] DEBUG - Scanning VS Code version 1.85.0
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for VS Code
+[2026-01-18 19:18:47] INFO - NO MATCH: VS Code 1.85.0 is not vulnerable to checked CVEs.
+[2026-01-18 19:18:47] DEBUG - Scanning Python version 3.9.2
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for Python
+[2026-01-18 19:18:47] WARNING - MATCH: Python 3.9.2 < 3.11.0. Status: VULNERABLE. CVE: CVE-2023-2345
+[2026-01-18 19:18:47] DEBUG - Scanning Node.js version 18.12.0
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:47] DEBUG - No VCK content found for Node.js. Marking as NOT_SCANNED.
+[2026-01-18 19:18:47] DEBUG - Scanning Docker version 20.10.5
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for Docker
+[2026-01-18 19:18:47] WARNING - MATCH: Docker 20.10.5 < 24.0.0. Status: VULNERABLE. CVE: CVE-2023-4567
+[2026-01-18 19:18:47] INFO - Scan Completed. Report saved to /Users/apatle/scan-engine/data/scan_results.json
+[2026-01-18 19:18:47] INFO - Scan Started
+[2026-01-18 19:18:47] DEBUG - Loading Fingerprint from /Users/apatle/scan-engine/data/fingerprint.json
+[2026-01-18 19:18:47] INFO - Found 5 products to check.
+[2026-01-18 19:18:47] DEBUG - Scanning PyCharm version 2023.1.5
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for PyCharm
+[2026-01-18 19:18:47] WARNING - MATCH: PyCharm 2023.1.5 < 2023.2.0. Status: VULNERABLE. CVE: CVE-2023-1234
+[2026-01-18 19:18:47] DEBUG - Scanning VS Code version 1.85.0
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for VS Code
+[2026-01-18 19:18:47] INFO - NO MATCH: VS Code 1.85.0 is not vulnerable to checked CVEs.
+[2026-01-18 19:18:47] DEBUG - Scanning Python version 3.9.2
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for Python
+[2026-01-18 19:18:47] WARNING - MATCH: Python 3.9.2 < 3.11.0. Status: VULNERABLE. CVE: CVE-2023-2345
+[2026-01-18 19:18:47] DEBUG - Scanning Node.js version 18.12.0
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:47] DEBUG - No VCK content found for Node.js. Marking as NOT_SCANNED.
+[2026-01-18 19:18:47] DEBUG - Scanning Docker version 20.10.5
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for Docker
+[2026-01-18 19:18:47] WARNING - MATCH: Docker 20.10.5 < 24.0.0. Status: VULNERABLE. CVE: CVE-2023-4567
+[2026-01-18 19:18:47] INFO - Scan Completed. Report saved to /Users/apatle/scan-engine/data/scan_results.json
+[2026-01-18 19:18:47] INFO - Scan Started
+[2026-01-18 19:18:47] DEBUG - Loading Fingerprint from /Users/apatle/scan-engine/data/fingerprint.json
+[2026-01-18 19:18:47] INFO - Found 5 products to check.
+[2026-01-18 19:18:47] DEBUG - Scanning PyCharm version 2023.1.5
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for PyCharm
+[2026-01-18 19:18:47] WARNING - MATCH: PyCharm 2023.1.5 < 2023.2.0. Status: VULNERABLE. CVE: CVE-2023-1234
+[2026-01-18 19:18:47] DEBUG - Scanning VS Code version 1.85.0
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for VS Code
+[2026-01-18 19:18:47] INFO - NO MATCH: VS Code 1.85.0 is not vulnerable to checked CVEs.
+[2026-01-18 19:18:47] DEBUG - Scanning Python version 3.9.2
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for Python
+[2026-01-18 19:18:47] WARNING - MATCH: Python 3.9.2 < 3.11.0. Status: VULNERABLE. CVE: CVE-2023-2345
+[2026-01-18 19:18:47] DEBUG - Scanning Node.js version 18.12.0
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:47] DEBUG - No VCK content found for Node.js. Marking as NOT_SCANNED.
+[2026-01-18 19:18:47] DEBUG - Scanning Docker version 20.10.5
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:47] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:47] DEBUG - Found matching VCK content for Docker
+[2026-01-18 19:18:47] WARNING - MATCH: Docker 20.10.5 < 24.0.0. Status: VULNERABLE. CVE: CVE-2023-4567
+[2026-01-18 19:18:47] INFO - Scan Completed. Report saved to /Users/apatle/scan-engine/data/scan_results.json
+[2026-01-18 19:18:51] INFO - Scan Started
+[2026-01-18 19:18:51] DEBUG - Loading Fingerprint from /Users/apatle/scan-engine/data/fingerprint.json
+[2026-01-18 19:18:51] INFO - Found 5 products to check.
+[2026-01-18 19:18:51] DEBUG - Scanning PyCharm version 2023.1.5
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:51] DEBUG - Found matching VCK content for PyCharm
+[2026-01-18 19:18:51] WARNING - MATCH: PyCharm 2023.1.5 < 2023.2.0. Status: VULNERABLE. CVE: CVE-2023-1234
+[2026-01-18 19:18:51] DEBUG - Scanning VS Code version 1.85.0
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:51] DEBUG - Found matching VCK content for VS Code
+[2026-01-18 19:18:51] INFO - NO MATCH: VS Code 1.85.0 is not vulnerable to checked CVEs.
+[2026-01-18 19:18:51] DEBUG - Scanning Python version 3.9.2
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:51] DEBUG - Found matching VCK content for Python
+[2026-01-18 19:18:51] WARNING - MATCH: Python 3.9.2 < 3.11.0. Status: VULNERABLE. CVE: CVE-2023-2345
+[2026-01-18 19:18:51] DEBUG - Scanning Node.js version 18.12.0
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Python.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/PyCharm.vck
+[2026-01-18 19:18:51] DEBUG - No VCK content found for Node.js. Marking as NOT_SCANNED.
+[2026-01-18 19:18:51] DEBUG - Scanning Docker version 20.10.5
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/VSCode.vck
+[2026-01-18 19:18:51] DEBUG - Parsing VCK file: /Users/apatle/scan-engine/Content/Docker.vck
+[2026-01-18 19:18:51] DEBUG - Found matching VCK content for Docker
+[2026-01-18 19:18:51] WARNING - MATCH: Docker 20.10.5 < 24.0.0. Status: VULNERABLE. CVE: CVE-2023-4567
+[2026-01-18 19:18:51] INFO - Scan Completed. Report saved to /Users/apatle/scan-engine/data/scan_results.json

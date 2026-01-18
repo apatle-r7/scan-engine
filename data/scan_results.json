@@ -1,0 +1,51 @@
+{
+  "scan_id": "SCAN-20260118134851",
+  "timestamp": "2026-01-18T13:48:51.313373+00:00Z",
+  "results": [
+    {
+      "software": "PyCharm",
+      "installed": "2023.1.5",
+      "vendor": "JetBrains",
+      "status": "VULNERABLE",
+      "cve": "CVE-2023-1234",
+      "severity": "9.8",
+      "solution": "Update PyCharm to 2023.2.1 or higher"
+    },
+    {
+      "software": "VS Code",
+      "installed": "1.85.0",
+      "vendor": "Microsoft",
+      "status": "SECURE",
+      "cve": null,
+      "severity": "0.0",
+      "solution": "No action required."
+    },
+    {
+      "software": "Python",
+      "installed": "3.9.2",
+      "vendor": "Python Software Foundation",
+      "status": "VULNERABLE",
+      "cve": "CVE-2023-2345",
+      "severity": "8.1",
+      "solution": "Update Python to 3.11.0 or higher"
+    },
+    {
+      "software": "Node.js",
+      "installed": "18.12.0",
+      "vendor": "Node.js Foundation",
+      "status": "NOT_SCANNED",
+      "cve": null,
+      "severity": "0.0",
+      "solution": "No vulnerability data available."
+    },
+    {
+      "software": "Docker",
+      "installed": "20.10.5",
+      "vendor": "Docker Inc",
+      "status": "VULNERABLE",
+      "cve": "CVE-2023-4567",
+      "severity": "8.8",
+      "solution": "Update Docker to 24.0.0 or higher"
+    }
+  ]
+}

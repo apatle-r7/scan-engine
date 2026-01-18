@@ -1,0 +1,39 @@
+{
+  "scan_metadata": {
+    "hostname": "workstation-01",
+    "timestamp": "2026-01-16T10:30:00Z",
+    "scan_agent": "Fingerprinting Agent v1.0"
+  },
+  "installed_software": [
+    {
+      "name": "PyCharm",
+      "version": "2023.1.5",
+      "vendor": "JetBrains",
+      "install_date": "2023-02-15"
+    },
+    {
+      "name": "VS Code",
+      "version": "1.85.0",
+      "vendor": "Microsoft",
+      "install_date": "2023-11-10"
+    },
+    {
+      "name": "Python",
+      "version": "3.9.2",
+      "vendor": "Python Software Foundation",
+      "install_date": "2022-08-20"
+    },
+    {
+      "name": "Node.js",
+      "version": "18.12.0",
+      "vendor": "Node.js Foundation",
+      "install_date": "2023-10-05"
+    },
+    {
+      "name": "Docker",
+      "version": "20.10.5",
+      "vendor": "Docker Inc",
+      "install_date": "2023-01-12"
+    }
+  ]
+}

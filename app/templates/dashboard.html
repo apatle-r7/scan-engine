@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vulnerability Scan Engine - Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🔒 Vulnerability Management Console</h1>
+                <p class="subtitle">Security Scan Engine & Assessment Dashboard</p>
+            </div>
+        </header>
+
+        <!-- Control Panel -->
+        <section class="control-panel">
+            <div class="control-content">
+                <h2>Scan Controls</h2>
+                <button id="scanBtn" class="btn btn-primary">
+                    <span class="btn-icon">🔍</span> Scan Now
+                </button>
+                <button id="refreshBtn" class="btn btn-secondary">
+                    <span class="btn-icon">🔄</span> Refresh Results
+                </button>
+                <span id="scanStatus" class="status-indicator"></span>
+            </div>
+        </section>
+
+        <!-- Summary Statistics -->
+        <section class="summary-panel">
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <div class="summary-label">Total Scanned</div>
+                    <div class="summary-value" id="totalScanned">-</div>
+                </div>
+                <div class="summary-card vulnerable">
+                    <div class="summary-label">Vulnerable</div>
+                    <div class="summary-value" id="vulnerableCount">-</div>
+                </div>
+                <div class="summary-card secure">
+                    <div class="summary-label">Secure</div>
+                    <div class="summary-value" id="secureCount">-</div>
+                </div>
+                <div class="summary-card warning">
+                    <div class="summary-label">Max Severity</div>
+                    <div class="summary-value" id="maxSeverity">-</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Table -->
+        <section class="results-panel">
+            <h2>Scan Results</h2>
+            <div class="table-container">
+                <table id="resultsTable" class="results-table">
+                    <thead>
+                        <tr>
+                            <th>Software</th>
+                            <th>Installed Version</th>
+                            <th>Vendor</th>
+                            <th>Status</th>
+                            <th>CVE</th>
+                            <th>Severity</th>
+                            <th>Solution</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <tr class="empty-row">
+                            <td colspan="7">No scan data available. Click "Scan Now" to begin.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Activity Logs -->
+        <section class="logs-panel">
+            <div class="logs-header">
+                <h2>Activity Logs</h2>
+                <button id="clearLogsBtn" class="btn btn-small">Clear</button>
+            </div>
+            <div class="logs-container">
+                <pre id="logsContent">No logs available yet.</pre>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Vulnerability Scan Engine v1.0 | Last Updated: <span id="lastUpdate">Never</span></p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
