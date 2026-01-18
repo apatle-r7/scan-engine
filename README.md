@@ -253,8 +253,6 @@ See `requirements.txt` for the complete list.
 - Export reports (PDF, Excel)
 - Custom vulnerability rules editor
 
-## License
-
 This project is part of an internship assignment for building a comprehensive vulnerability management system.
 Learnt how InsightVM does comparative analysis amongst .vck files and fingerprinted reports.
 
